@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Jabin — Frontend Developer</title>
+    <link rel="stylesheet" href="./Style.css" />
+    <meta name="description" content="Jabin — Frontend Developer. Creative interfaces and micro-interactions." />
+</head>
+
+<body>
+    <header class="topbar">
+        <div class="brand">
+            <div class="logo">J</div>
+            <div>
+                <h1 class="name">Jabin</h1>
+                <p class="role">Frontend Developer • Creative Interfaces</p>
+            </div>
+        </div>
+        <div class="controls">
+            <button id="themeToggle" aria-label="Toggle theme">🌙</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <div class="hero-left">
+                <h2>Hello — I'm <span class="accent">Jabin</span></h2>
+                <p class="lead">I design and build unique, accessible front-end experiences. I'm focused on clear
+                    interactions and delightful details.</p>
+                <div class="cta-row">
+                    <a class="btn" href="#projects">See work</a>
+                    <a class="btn ghost" href="#contact">Contact</a>
+                </div>
+            </div>
+            <div class="hero-right">
+                <!-- Profile image (your provided file) -->
+                <img src="./mini-removebg-preview.png" alt="Portrait of Jabin" class="hero-image" />
+
+                <!-- Unique card sits beside the image on wide screens -->
+                <div class="card-unique">
+                    <div class="card-inner">
+                        <h3>This</h3>
+                        <p class="big">A minimal micro-interaction system</p>
+                        <button id="thisMoreBtn" class="btn small">This & More</button>
+                        <div id="morePanel" class="more-panel" aria-hidden="true">
+                            <ul>
+                                <li>Animated cards with tilt</li>
+                                <li>Filterable portfolio</li>
+                                <li>Dark mode with smooth transition</li>
+                                <li>Contact form + copy-email</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <h2>Selected Projects</h2>
+            <div class="filters">
+                <button class="filter active" data-filter="*">All</button>
+                <button class="filter" data-filter="web">Web</button>
+                <button class="filter" data-filter="ui">UI</button>
+                <button class="filter" data-filter="animation">Animation</button>
+            </div>
+            <div class="grid">
+                <article class="tile" data-tags="web ui">
+                    <div class="tile-inner">
+                        <h3>Interactive Resume</h3>
+                        <p>Micro-interactions and accessible layout.</p>
+                        <a class="link" href="#">View</a>
+                    </div>
+                </article>
+                <article class="tile" data-tags="ui animation">
+                    <div class="tile-inner">
+                        <h3>SVG Motion UI</h3>
+                        <p>Playful, performant SVG-based transitions.</p>
+                        <a class="link" href="#">View</a>
+                    </div>
+                </article>
+                <article class="tile" data-tags="web animation">
+                    <div class="tile-inner">
+                        <h3>Landing Page Prototype</h3>
+                        <p>Fast, responsive, conversion-focused layout.</p>
+                        <a class="link" href="#">View</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <h2>Contact</h2>
+            <form id="contactForm" class="contact-form" novalidate>
+                <label>
+                    <span>Name</span>
+                    <input type="text" name="name" required />
+                </label>
+                <label>
+                    <span>Email</span>
+                    <input type="email" name="email" required />
+                </label>
+                <label>
+                    <span>Message</span>
+                    <textarea name="message" rows="4" required></textarea>
+                </label>
+                <div class="form-row">
+                    <button type="submit" class="btn">Send</button>
+                    <button type="button" id="copyEmail" class="btn ghost">Copy Email</button>
+                </div>
+                <p id="formMsg" class="muted" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <small>© <span id="year"></span> Jabin — Built with care</small>
+    </footer>
+
+    <script src="./main.js"></script>
+</body>
+
+</html>
